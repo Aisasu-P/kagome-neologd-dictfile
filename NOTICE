@@ -1,0 +1,52 @@
+kagome-neologd-dictfile
+Copyright 2026 Aisasu-P (X: Isashikarian3)
+
+本パッケージは、kagome (https://github.com/ikawaha/kagome) v2 向けに
+mecab-ipadic-NEologd の辞書データをコンパイルしたものです。
+
+以下のプロジェクトに由来するデータを含んでいます。
+
+================================================================================
+1. mecab-ipadic-NEologd
+================================================================================
+
+Copyright (C) 2015-2019 Toshinori Sato (@overlast)
+https://github.com/neologd/mecab-ipadic-neologd
+
+ライセンス: Apache License, Version 2.0
+
+mecab-ipadic-NEologd の辞書データには、株式会社はてな（はてなキーワード）、
+日本郵便株式会社（郵便番号データ）、スナフキん氏（日本全国駅名一覧）、
+工藤拓氏（人名エントリデータ）等のデータソースに由来するエントリが
+含まれています。
+
+各データソースの著作権・帰属情報の詳細は、元リポジトリの COPYING ファイルを
+そのまま同梱した以下のファイルを参照してください:
+
+  licenses/mecab-ipadic-neologd-COPYING
+
+================================================================================
+2. mecab-ipadic (IPAdic)
+================================================================================
+
+Copyright 2000, 2001, 2002, 2003 Nara Institute of Science
+and Technology.  All Rights Reserved.
+
+ライセンス: NAIST-2003 (BSD系)
+辞書エントリの多くは ICOT Free Software に由来します。
+
+ライセンス全文は、元リポジトリの COPYING ファイルをそのまま同梱した
+以下のファイルを参照してください:
+
+  licenses/mecab-ipadic-COPYING
+
+================================================================================
+3. kagome-dict
+================================================================================
+
+Copyright 2014-2023 ikawaha
+https://github.com/ikawaha/kagome-dict
+
+ライセンス: Apache License, Version 2.0
+
+辞書のコンパイルおよびロードに kagome-dict (v1.0.8) を使用しています。

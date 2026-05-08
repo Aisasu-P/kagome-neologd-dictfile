@@ -1,0 +1,5 @@
+# 辞書ファイル（GitHub Releases のアセットとして配布するため、Git管理対象外）
+dict/
+*.dict
+*.dict.gz
+*.dict.zip
