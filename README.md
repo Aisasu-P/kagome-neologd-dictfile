@@ -19,7 +19,7 @@ Go パッケージとしてではなく、**単体の辞書ファイル（`.dict
 
 ## ダウンロード
 
-[Releases ページ](https://github.com/Aisasu-P/kagome-neologd-dictfile/releases) から所望のリリースを選び、アセットに添付されている辞書ファイル（`ipa-neologd.dict`）をダウンロードしてください。
+[Releases ページ](../../releases)から所望のバージョンを選び、アセットに添付されている辞書ファイル（`ipa-neologd.dict`）をダウンロードしてください。
 
 ## 使い方
 
@@ -60,7 +60,7 @@ NEologd の辞書データには、株式会社はてな（はてなキーワー
 ### kagome-dict
 
 - 著作権: Copyright 2014-2023 ikawaha
-- ライセンス: Apache License, Version 2.0
+- ライセンス: MIT License
 - リポジトリ: https://github.com/ikawaha/kagome-dict (v1.0.8)
 
 ### 変更点

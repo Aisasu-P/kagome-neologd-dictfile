@@ -1,7 +1,7 @@
-kagome-neologd-dictfile
+kagome-neologd-dict
 Copyright 2026 Aisasu-P (X: Isashikarian3)
 
-本パッケージは、kagome (https://github.com/ikawaha/kagome) v2 向けに
+本パッケージは、kagome (https://github.com/ikawaha/kagome) 向けに
 mecab-ipadic-NEologd の辞書データをコンパイルしたものです。
 
 以下のプロジェクトに由来するデータを含んでいます。
@@ -47,6 +47,6 @@ and Technology.  All Rights Reserved.
 Copyright 2014-2023 ikawaha
 https://github.com/ikawaha/kagome-dict
 
-ライセンス: Apache License, Version 2.0
+ライセンス: MIT License
 
 辞書のコンパイルおよびロードに kagome-dict (v1.0.8) を使用しています。
